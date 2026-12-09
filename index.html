@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141c2c">
+  <meta name="description" content="Explore automatic and manual driving lessons, lesson packages and driving test preparation in Brisbane, Logan and the Gold Coast.">
+  <title>Openlane Driving School | Brisbane Driving Lessons</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/brisbane-road-hero.webp" imagesrcset="assets/brisbane-road-hero-mobile.webp 840w, assets/brisbane-road-hero.webp 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/site.js" defer></script>
+  <script src="assets/motion.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-brand" viewBox="0 0 40 40"><path d="M9 33c0-6 3-10 9-14l10-8M17 34c0-5 2-8 7-11l7-5M26 33c1-3 3-5 6-7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><circle cx="30" cy="9" r="2.4" fill="currentColor"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 11-8 11s-8-5.7-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="icon-car" viewBox="0 0 24 24"><path d="m5 10 1.7-4.1A2 2 0 0 1 8.6 4.7h6.8a2 2 0 0 1 1.9 1.2L19 10m-14 0h14m-14 0-1.4 2.3V18h2.7v-2h11.4v2h2.7v-5.7L19 10M7 13h1.5m7 0H17"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 22s7.5-3.4 7.5-9.7V5.5L12 2.6 4.5 5.5v6.8C4.5 18.6 12 22 12 22Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-route" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="19" r="2"/><path d="M9 5h7.5a3.5 3.5 0 0 1 0 7h-9a3.5 3.5 0 0 0 0 7H15"/></symbol>
+    <symbol id="icon-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.3"/><path d="M5 21v-2.5A4.5 4.5 0 0 1 9.5 14h5a4.5 4.5 0 0 1 4.5 4.5V21"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1c2.5-1.9 5.5-1.9 7.6-.6 2.4 1.5 4.5 1.5 6.4-.1v10.8c-1.9 1.6-4 1.6-6.4.1C10.5 13 7.5 13 5 14.9"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-8.6 8.4c-1.4 0-2.6-.3-3.8-.9L4 20l1-4a8 8 0 0 1-1.3-4.4 8.4 8.4 0 0 1 16.8 0Z"/><path d="M9 11.5h6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M8 3v5m8-5v5M4 10h16m-11 5h6"/></symbol>
+    <symbol id="icon-replay" viewBox="0 0 24 24">
+      <path d="M4 10a8 8 0 1 1 .6 6.5M4 10V4m0 6h6"/>
+    </symbol>
+    <symbol id="diagram-car" viewBox="-28 -15 56 30">
+      <path d="M-17-12h28l10 1q6 1 6 7v8q0 6-6 7l-10 1h-28q-10 0-10-10v-4q0-10 10-10z" fill="currentColor" stroke="#132424" stroke-width="1"/>
+      <path d="M-18-8h7l3 3v10l-3 3h-7q3-8 0-16zm11 0h15l6 3v10l-6 3H-7l3-4v-8z" fill="#19283a"/>
+      <path d="M0-7v14m10-13v12" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M21-6h3m-3 12h3" fill="none" stroke="#fff4d9" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M-24-4v-3m0 11v3" stroke="#a84c41" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="diagram-tree" viewBox="-15 -15 30 30">
+      <circle r="13" fill="#23384c" stroke="#58748b" stroke-width="1.1"/>
+      <circle r="8" fill="#2c4960"/>
+      <path d="M-4-2a5 5 0 0 1 6-3" fill="none" stroke="#809db1" stroke-opacity=".65" stroke-width="1.1" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-parking" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 16V8h3.1a2.3 2.3 0 1 1 0 4.6H10"/></symbol>
+    <symbol id="icon-signal" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="20" rx="3"/><path d="M12 6.7h.01M12 12h.01M12 17.3h.01" stroke-width="2.5"/></symbol>
+    <symbol id="icon-roundabout" viewBox="0 0 24 24"><path d="M19.5 11a7.6 7.6 0 1 0-4.1 7.8m4.1-7.8V6m0 5h-5"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Openlane Driving School home">
+        <svg class="brand-mark" aria-hidden="true"><use href="#icon-brand"/></svg>
+        <span>Openlane<span class="wordmark-small">Driving School</span></span>
+      </a>
+      <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+      </button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#included">What’s included</a>
+        <a href="#drive-demos">Driving demos</a>
+        <a href="#lessons">Prices &amp; packages</a>
+        <a href="#locations">Locations</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-secondary" href="#test-prep">Test-day support</a>
+        <a class="button header-book" href="#find" data-book="single">Request a lesson</a>
+      </div>
+    </div>
+    <div class="page-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <div class="hero-stage">
+      <section class="hero" aria-labelledby="hero-title">
+        <figure class="hero-figure">
+          <img src="assets/brisbane-road-hero.webp" srcset="assets/brisbane-road-hero-mobile.webp 840w, assets/brisbane-road-hero.webp 1920w" sizes="100vw" width="1920" height="960" alt="A learner with her L plate beside a parked car at a Brisbane riverfront lookout after sunset" fetchpriority="high">
+          <figcaption class="hero-rate">
+            <span><strong data-starting-price>$89</strong> / first hour</span>
+            <small data-preview>Sample price · automatic</small>
+            <small data-live hidden>Automatic lesson</small>
+          </figcaption>
+        </figure>
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="eyebrow region-label"><span></span> Brisbane Driving School</p>
+            <h1 id="hero-title">Own the<br><em>road ahead.</em></h1>
+            <p class="hero-intro">Build confidence behind the wheel with one-to-one automatic and manual driving lessons in Brisbane, Logan and the Gold Coast.</p>
+            <div class="hero-actions">
+              <a class="button" href="#find"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg> Find my lesson</a>
+              <a class="hero-demo-link" href="#drive-demos"><span><svg class="icon" aria-hidden="true"><use href="#icon-play"/></svg></span> Watch driving demos</a>
+            </div>
+            <ul class="hero-inclusions">
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-car"/></svg> Dual-control cars</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Local pick-up &amp; drop-off</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#icon-flag"/></svg> Mock tests &amp; test-day help</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="finder-wrap shell" id="find" aria-labelledby="finder-title">
+        <div class="finder">
+          <div class="finder-heading">
+            <span class="finder-icon"><svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg></span>
+            <div><h2 id="finder-title">Find your lesson</h2><p id="finder-hint">Select a suburb and transmission to compare lessons.</p></div>
+          </div>
+          <form id="find-form" aria-describedby="finder-hint">
+            <label class="field"><span>Pick-up suburb</span><input id="suburb" name="suburb" list="suburbs" placeholder="e.g. Chermside" maxlength="80" autocomplete="off" required></label>
+            <datalist id="suburbs"></datalist>
+            <label class="field"><span>Transmission</span>
+              <select id="find-transmission" name="transmission" required><option value="">Choose a type</option><option value="automatic">Automatic</option><option value="manual">Manual</option></select>
+            </label>
+            <button class="button" type="submit">See lesson options</button>
+          </form>
+        </div>
+        <p class="sr-only" id="finder-status" role="status"></p>
+      </section>
+
+      <nav class="shell journey" aria-label="Your driving lesson journey">
+        <p>From L plates to P plates</p>
+        <ol>
+          <li class="journey-plate" aria-hidden="true">L</li>
+          <li><a href="#included"><span>01</span><strong>What’s included</strong></a></li>
+          <li><a href="#first-lesson"><span>02</span><strong>Your first lesson</strong></a></li>
+          <li><a href="#lessons"><span>03</span><strong>Lessons &amp; prices</strong></a></li>
+          <li><a href="#test-prep"><span>04</span><strong>Test day</strong></a></li>
+          <li class="journey-plate provisional" aria-hidden="true">P</li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="section demos-section" id="drive-demos" aria-labelledby="demos-title">
+      <div class="shell demos-layout">
+        <div class="demos-intro" data-reveal>
+          <p class="eyebrow"><span></span> Driving demos</p>
+          <h2 id="demos-title">See the move<br>before you <em>drive.</em></h2>
+          <p class="section-intro">Choose a manoeuvre. Follow the car as it slows, turns and lines up, with playback controls on every demo.</p>
+          <div class="demos-tabs" role="tablist" aria-label="Choose a driving manoeuvre" data-demo-tabs hidden>
+            <button class="demo-tab" id="demo-tab-bay" data-demo-tab="bay" type="button" role="tab" aria-controls="demo-panel-bay"><svg class="icon" aria-hidden="true"><use href="#icon-parking"/></svg><span>Parking bay</span></button>
+            <button class="demo-tab" id="demo-tab-intersection" data-demo-tab="intersection" type="button" role="tab" aria-controls="demo-panel-intersection"><svg class="icon" aria-hidden="true"><use href="#icon-signal"/></svg><span>Traffic lights</span></button>
+            <button class="demo-tab" id="demo-tab-roundabout" data-demo-tab="roundabout" type="button" role="tab" aria-controls="demo-panel-roundabout"><svg class="icon" aria-hidden="true"><use href="#icon-roundabout"/></svg><span>Roundabout</span></button>
+            <button class="demo-tab" id="demo-tab-parallel" data-demo-tab="parallel" type="button" role="tab" aria-controls="demo-panel-parallel"><svg class="icon" aria-hidden="true"><use href="#icon-car"/></svg><span>Parallel parking</span></button>
+          </div>
+        </div>
+        <div class="demos-panels" data-reveal>
+          <div id="demo-panel-bay" data-demo-panel="bay" aria-labelledby="demo-tab-bay">
+            <figure class="driving-scene" data-scene="bay">
+              <svg class="diagram" viewBox="0 0 600 320" role="img" aria-label="A car approaches a parking bay, pauses and turns into the marked space.">
+                <rect class="diagram-base" width="600" height="320"/>
+                <rect class="diagram-zone" x="21" y="18" width="558" height="284" rx="16"/>
+                <path class="diagram-road" d="M24 166H576" stroke-width="79"/>
+                <path class="diagram-edge" d="M24 126H576m-552 80H576"/>
+                <path class="diagram-bays" d="M75 54h450v72H75zm90 0v72m90-72v72m90-72v72m90-72v72 M75 206h450v68H75zm90 0v68m90-68v68m90-68v68m90-68v68"/>
+                <rect class="diagram-target" x="347" y="56" width="86" height="68" rx="2"/>
+                <path class="diagram-divider" d="M24 166H576"/>
+                <text x="46" y="42">PARKING BAY</text>
+                <text x="390" y="42" text-anchor="middle">PRACTICE SPACE</text>
+                
+                <use href="#diagram-tree" width="26" height="26" x="33" y="54"/>
+                <use href="#diagram-tree" width="26" height="26" x="539" y="57"/>
+                <use href="#diagram-tree" width="26" height="26" x="34" y="240"/>
+                <use href="#diagram-tree" width="26" height="26" x="540" y="239"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(120 91) rotate(90)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(209 91) rotate(90)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(479 91) rotate(90)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(300 241) rotate(-90)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(479 241) rotate(-90)"/>
+                <path class="diagram-route" d="M60 151H331"/>
+                <path class="diagram-trail" d="M60 151H331" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="approach"/>
+                <path class="diagram-route" d="M331 151 C367 151 389 134 389 90"/>
+                <path class="diagram-trail" d="M331 151 C367 151 389 134 389 90" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="turn"/>
+                <g class="diagram-driver" data-scene-vehicle transform="translate(60 151) rotate(0)">
+                  <use href="#diagram-car" x="-28" y="-15" width="56" height="30"/>
+                </g>
+              </svg>
+              <figcaption>
+                <div class="scene-titles"><strong>Finding a parking bay</strong><span data-scene-step>Approach the bay</span></div>
+                <div class="scene-controls" data-scene-controls hidden>
+                  <button class="scene-toggle" data-scene-toggle type="button" data-paused="false"><span aria-hidden="true"></span><small>Pause animation</small></button>
+                  <button class="scene-replay" data-scene-replay type="button" aria-label="Replay finding a parking bay"><svg class="icon" aria-hidden="true"><use href="#icon-replay"/></svg></button>
+                </div>
+                <span class="scene-progress" aria-hidden="true"><span data-scene-progress></span></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div id="demo-panel-intersection" data-demo-panel="intersection" aria-labelledby="demo-tab-intersection">
+            <figure class="driving-scene" data-scene="intersection">
+              <svg class="diagram" viewBox="0 0 600 320" role="img" aria-label="A car stops at a red traffic signal, waits for green and turns left through the intersection.">
+                <rect class="diagram-base" width="600" height="320"/>
+                <path class="diagram-road-edge" d="M0 160h600M319 0v320" stroke-width="122"/>
+                <path class="diagram-road" d="M0 160h600M319 0v320" stroke-width="116"/>
+                <path class="diagram-divider" d="M0 160h256m126 0h218M319 0v96m0 128v96"/>
+                <path class="diagram-strong" d="M250 106v53m128 3v53m-57-123h53m-111 135h53"/>
+                <path class="diagram-crossing" d="M258 102v116m123-116v116m-124-120h124m-124 126h124"/>
+                <text x="24" y="36">SIGNALISED INTERSECTION</text>
+                <text x="434" y="283">PRACTICE TURN</text>
+                <g data-scene-signal transform="translate(235 79)">
+                  <rect class="diagram-signal-box" x="-8" y="-18" width="16" height="37" rx="5"/>
+                  <circle class="signal-red" cy="-11" r="4"/><circle class="signal-amber" r="4"/><circle class="signal-green" cy="11" r="4"/>
+                </g>
+                
+                <use href="#diagram-tree" width="26" height="26" x="32" y="58"/>
+                <use href="#diagram-tree" width="26" height="26" x="62" y="60"/>
+                <use href="#diagram-tree" width="26" height="26" x="96" y="57"/>
+                <use href="#diagram-tree" width="26" height="26" x="487" y="51"/>
+                <use href="#diagram-tree" width="26" height="26" x="523" y="55"/>
+                <use href="#diagram-tree" width="26" height="26" x="553" y="51"/>
+                <use href="#diagram-tree" width="26" height="26" x="57" y="257"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(507 187) rotate(180)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(348 52) rotate(90)"/>
+                <path class="diagram-route" d="M45 132H221"/>
+                <path class="diagram-trail" d="M45 132H221" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="approach"/>
+                <path class="diagram-route" d="M221 132H248 Q290 132 290 89V40"/>
+                <path class="diagram-trail" d="M221 132H248 Q290 132 290 89V40" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="turn"/>
+                <g class="diagram-driver" data-scene-vehicle transform="translate(45 132) rotate(0)">
+                  <use href="#diagram-car" x="-28" y="-15" width="56" height="30"/>
+                </g>
+              </svg>
+              <figcaption>
+                <div class="scene-titles"><strong>Approaching an intersection</strong><span data-scene-step>Approach the intersection</span></div>
+                <div class="scene-controls" data-scene-controls hidden>
+                  <button class="scene-toggle" data-scene-toggle type="button" data-paused="false"><span aria-hidden="true"></span><small>Pause animation</small></button>
+                  <button class="scene-replay" data-scene-replay type="button" aria-label="Replay approaching an intersection"><svg class="icon" aria-hidden="true"><use href="#icon-replay"/></svg></button>
+                </div>
+                <span class="scene-progress" aria-hidden="true"><span data-scene-progress></span></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div id="demo-panel-roundabout" data-demo-panel="roundabout" aria-labelledby="demo-tab-roundabout">
+            <figure class="driving-scene" data-scene="roundabout">
+              <svg class="diagram" viewBox="0 0 600 320" role="img" aria-label="A car slows at the entry and follows the roundabout clockwise before taking the exit.">
+                <rect class="diagram-base" width="600" height="320"/>
+                <path class="diagram-road-edge" d="M0 168h209m182 0h209M300 0v77m0 182v61" stroke-width="74"/>
+                <path class="diagram-road" d="M0 168h209m182 0h209M300 0v77m0 182v61" stroke-width="69"/>
+                <circle class="diagram-round-edge" cx="300" cy="168" r="105"/>
+                <circle class="diagram-round-road" cx="300" cy="168" r="102"/>
+                <circle class="diagram-island" cx="300" cy="168" r="60"/>
+                <circle class="diagram-island-inner" cx="300" cy="168" r="48"/>
+                <path class="diagram-divider" d="M0 168h195m210 0h195M300 0v64m0 208v48"/>
+                <path class="diagram-bays" d="M193 138v23m213 10v25m-135 79h23m17-214h23"/>
+                <text x="25" y="36">ROUNDABOUT</text>
+                <text x="485" y="122">EXIT</text>
+                
+                <use href="#diagram-tree" width="26" height="26" x="24" y="62"/>
+                <use href="#diagram-tree" width="26" height="26" x="62" y="76"/>
+                <use href="#diagram-tree" width="26" height="26" x="110" y="57"/>
+                <use href="#diagram-tree" width="26" height="26" x="458" y="57"/>
+                <use href="#diagram-tree" width="26" height="26" x="501" y="67"/>
+                <use href="#diagram-tree" width="26" height="26" x="539" y="50"/>
+                <use href="#diagram-tree" width="26" height="26" x="264" y="141"/>
+                <use href="#diagram-tree" width="26" height="26" x="307" y="151"/>
+                <use href="#diagram-tree" width="26" height="26" x="288" y="175"/>
+                <use href="#diagram-tree" width="26" height="26" x="507" y="239"/>
+                <use href="#diagram-tree" width="26" height="26" x="547" y="254"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(535 188) rotate(180)"/>
+                <path class="diagram-route" d="M45 149 H166 Q183 149 202 149"/>
+                <path class="diagram-trail" d="M45 149 H166 Q183 149 202 149" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="approach"/>
+                <path class="diagram-route" d="M202 149 C223 149 225 121 238 107 C269 74 325 72 357 103"/>
+                <path class="diagram-trail" d="M202 149 C223 149 225 121 238 107 C269 74 325 72 357 103" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="circle"/>
+                <path class="diagram-route" d="M357 103 C378 122 390 149 425 149 H553"/>
+                <path class="diagram-trail" d="M357 103 C378 122 390 149 425 149 H553" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="exit"/>
+                <g class="diagram-driver" data-scene-vehicle transform="translate(45 149) rotate(0)">
+                  <use href="#diagram-car" x="-28" y="-15" width="56" height="30"/>
+                </g>
+              </svg>
+              <figcaption>
+                <div class="scene-titles"><strong>Following a roundabout</strong><span data-scene-step>Approach the roundabout</span></div>
+                <div class="scene-controls" data-scene-controls hidden>
+                  <button class="scene-toggle" data-scene-toggle type="button" data-paused="false"><span aria-hidden="true"></span><small>Pause animation</small></button>
+                  <button class="scene-replay" data-scene-replay type="button" aria-label="Replay following a roundabout"><svg class="icon" aria-hidden="true"><use href="#icon-replay"/></svg></button>
+                </div>
+                <span class="scene-progress" aria-hidden="true"><span data-scene-progress></span></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div id="demo-panel-parallel" data-demo-panel="parallel" aria-labelledby="demo-tab-parallel">
+            <figure class="driving-scene" data-scene="parallel">
+              <svg class="diagram" viewBox="0 0 600 320" role="img" aria-label="A driver pulls ahead, reverses into a kerbside space and straightens the car.">
+                <rect class="diagram-base" width="600" height="320"/>
+                <rect class="diagram-zone" x="20" y="17" width="560" height="285" rx="16"/>
+                <path class="diagram-road" d="M23 173h554" stroke-width="137"/>
+                <path class="diagram-divider" d="M23 172h554"/>
+                <path class="diagram-edge" d="M24 104h552M24 277h552"/>
+                <path class="diagram-bays" d="M87 233h423v44H87zm119 0v44m203-44v44"/>
+                <rect class="diagram-target" x="210" y="235" width="195" height="40" rx="3"/>
+                <text x="44" y="47">PARALLEL PARKING</text>
+                <text x="307" y="296" text-anchor="middle">PARKING SPACE</text>
+                
+                <use href="#diagram-tree" width="26" height="26" x="44" y="64"/>
+                <use href="#diagram-tree" width="26" height="26" x="92" y="64"/>
+                <use href="#diagram-tree" width="26" height="26" x="130" y="64"/>
+                <use href="#diagram-tree" width="26" height="26" x="461" y="63"/>
+                <use href="#diagram-tree" width="26" height="26" x="500" y="64"/>
+                <use href="#diagram-tree" width="26" height="26" x="540" y="64"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(163 254) rotate(180)"/>
+                <use class="diagram-parked" href="#diagram-car" x="-28" y="-15" width="56" height="30" transform="translate(464 254) rotate(180)"/>
+                <path class="diagram-route" d="M542 211H223"/>
+                <path class="diagram-trail" d="M542 211H223" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="approach"/>
+                <path class="diagram-route" d="M223 211 C258 211 260 237 296 248 C311 253 330 254 357 254"/>
+                <path class="diagram-trail" d="M223 211 C258 211 260 237 296 248 C311 253 330 254 357 254" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="reverse"/>
+                <path class="diagram-route" d="M357 254H329"/>
+                <path class="diagram-trail" d="M357 254H329" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" data-route="straighten"/>
+                <g class="diagram-driver" data-scene-vehicle transform="translate(542 211) rotate(180)">
+                  <use href="#diagram-car" x="-28" y="-15" width="56" height="30"/>
+                </g>
+              </svg>
+              <figcaption>
+                <div class="scene-titles"><strong>Reversing into a space</strong><span data-scene-step>Pull forward past the space</span></div>
+                <div class="scene-controls" data-scene-controls hidden>
+                  <button class="scene-toggle" data-scene-toggle type="button" data-paused="false"><span aria-hidden="true"></span><small>Pause animation</small></button>
+                  <button class="scene-replay" data-scene-replay type="button" aria-label="Replay reversing into a space"><svg class="icon" aria-hidden="true"><use href="#icon-replay"/></svg></button>
+                </div>
+                <span class="scene-progress" aria-hidden="true"><span data-scene-progress></span></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gift-section section" aria-labelledby="gift-title">
+      <div class="shell gift-grid">
+        <div class="gift-visual" data-reveal aria-hidden="true">
+          <div class="gift-ticket gift-ticket-back"><span>Openlane</span><small>Driving School</small></div>
+          <div class="gift-ticket gift-ticket-front">
+            <svg aria-hidden="true"><use href="#icon-brand"/></svg>
+            <span>Driving lesson<br>gift voucher</span>
+            <small>Openlane Driving School</small>
+          </div>
+        </div>
+        <div data-reveal>
+          <p class="eyebrow"><span></span> Driving lesson gifts</p>
+          <h2 id="gift-title">Give them time<br>behind the <em>wheel.</em></h2>
+          <p class="section-intro">A first lesson or a lesson pack can help someone get started. Ask about options for their suburb and preferred transmission.</p>
+          <a class="button" href="#find" data-book="gift">Enquire about a gift lesson</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="included" aria-labelledby="included-title">
+      <div class="shell editorial-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span></span> What’s included</p>
+          <h2 id="included-title">Learn on your<br>own <em>terms.</em></h2>
+          <dl class="feature-list">
+            <div><dt>Pick-up close to home</dt><dd>Meet at an agreed location in your suburb, whether that’s home, school or work.</dd></div>
+            <div><dt>A plan for your experience</dt><dd>Start with the controls or practise the skills you need next, from turns and lane changes to parking.</dd></div>
+            <div><dt>Dual-control cars</dt><dd>Your instructor has controls on their side so they can step in during lessons.</dd></div>
+          </dl>
+        </div>
+        <div class="illustration-stack" data-reveal>
+          <img class="inset-photo" src="assets/learner-driver.webp" width="1400" height="1050" loading="lazy" decoding="async" alt="A learner in the driver’s seat of a parked car on a suburban Brisbane street">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="first-lesson" aria-labelledby="first-title">
+      <div class="shell first-grid">
+        <figure class="lesson-figure" data-reveal>
+          <img src="assets/first-lesson.webp" width="1200" height="900" alt="A driving instructor talking a learner through their next step inside a parked car" loading="lazy" decoding="async">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg> Talk through your goals before you drive.</figcaption>
+        </figure>
+        <div class="first-content" data-reveal>
+          <p class="eyebrow"><span></span> Your first lesson</p>
+          <h2 id="first-title">A calm start.<br><em>At your pace.</em></h2>
+          <ol class="lesson-steps">
+            <li><span aria-hidden="true">1</span><div><h3>Meet at your pick-up point</h3><p>Meet your instructor at an agreed location and talk through any nerves or previous experience.</p></div></li>
+            <li><span aria-hidden="true">2</span><div><h3>Start somewhere quiet</h3><p>Get familiar with the controls and practise the basics before moving to busier roads when you’re ready.</p></div></li>
+            <li><span aria-hidden="true">3</span><div><h3>Leave with a practice plan</h3><p>Finish with feedback on what went well and one or two things to practise before the next lesson.</p></div></li>
+            <li><span aria-hidden="true">4</span><div><h3>Finish at your agreed drop-off point</h3><p>Ask any questions about your next practice drive. If you use a logbook, have it ready for the lesson record.</p></div></li>
+          </ol>
+          <a class="underlink" href="#find" data-book="single">Request your first lesson</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lessons-section" id="lessons" aria-labelledby="lessons-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="eyebrow"><span></span> Lessons &amp; packages</p><h2 id="lessons-title">Driving lesson<br><em>prices &amp; packages.</em></h2></div>
+          <div class="pricing-controls">
+            <p>Start with an hour or build a regular routine. Choose the transmission you’d like to learn in.</p>
+            <fieldset class="segmented"><legend class="sr-only">Choose a transmission for prices</legend>
+              <label><input type="radio" name="prices-transmission" value="automatic" checked><span>Automatic</span></label>
+              <label><input type="radio" name="prices-transmission" value="manual"><span>Manual</span></label>
+            </fieldset>
+          </div>
+        </div>
+        <div id="lesson-match" class="lesson-match" role="status" hidden></div>
+        <p class="sr-only" id="pricing-status" role="status"></p>
+        <div class="price-grid">
+          <article class="price-card" data-reveal>
+            <div class="price-top"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg></span><span>60 minutes</span></div>
+            <h3>Single lesson</h3>
+            <p>Get a feel for the car or focus on a skill you want to practise.</p>
+            <div class="price"><strong data-price="single">$89</strong><span> / lesson</span></div>
+            <ul class="checklist"><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> One-to-one driving practice</li><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Pick-up and drop-off</li></ul>
+            <a class="button outline-button" href="#find" data-book="single">Choose single lesson</a>
+          </article>
+          <article class="price-card feature-card" data-reveal data-delay="85">
+            <div class="price-top"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg></span><span>5 × 60 minutes</span></div>
+            <h3>5-lesson pack</h3>
+            <p>Keep your momentum with a block of time to practise between lessons.</p>
+            <div class="price"><strong data-price="five">$419</strong><span> / pack</span></div>
+            <ul class="checklist"><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Five one-to-one lessons</li><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Progress check each lesson</li></ul>
+            <a class="button accent-button" href="#find" data-book="five">Choose 5-lesson pack</a>
+          </article>
+          <article class="price-card" data-reveal data-delay="170">
+            <div class="price-top"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#icon-flag"/></svg></span><span>10 × 60 minutes</span></div>
+            <h3>10-lesson pack</h3>
+            <p>Build from the basics to more complex roads over a longer plan.</p>
+            <div class="price"><strong data-price="ten">$799</strong><span> / pack</span></div>
+            <ul class="checklist"><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Ten one-to-one lessons</li><li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Skills and test preparation</li></ul>
+            <a class="button outline-button" href="#find" data-book="ten">Choose 10-lesson pack</a>
+          </article>
+        </div>
+        <p class="price-note" data-preview>Sample prices in AUD for this website preview.</p>
+        <div class="lesson-practice" data-reveal>
+          <div><h3>From quiet streets to busy intersections</h3><p>Practise looking ahead, checking mirrors and keeping a steady pace as the roads get busier.</p></div>
+          <a class="underlink" href="#drive-demos" data-scene-link="intersection">Watch the intersection demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section instructors-section" id="instructors" aria-labelledby="instructors-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="eyebrow"><span></span> One-to-one instruction</p><h2 id="instructors-title">Find the right<br><em>lesson focus.</em></h2></div>
+          <p class="section-intro">Tell your instructor which situations make you nervous and what you want to get out of the lesson.</p>
+        </div>
+        <div class="focus-grid">
+          <article data-reveal><svg class="icon" aria-hidden="true"><use href="#icon-person"/></svg><h3>New or nervous drivers</h3><p>Get familiar with the car, then practise at a pace and in an area where you feel comfortable.</p><a class="underlink" href="#first-lesson">See how a first lesson works</a></article>
+          <article data-reveal data-delay="85"><svg class="icon" aria-hidden="true"><use href="#icon-car"/></svg><h3>Automatic and manual</h3><p>Choose a transmission and ask for help with the skills you need to practise between lessons.</p><a class="underlink" href="#lessons">Compare both options</a></article>
+          <article data-reveal data-delay="170"><svg class="icon" aria-hidden="true"><use href="#icon-flag"/></svg><h3>Drivers near test day</h3><p>Use a mock test to identify small habits to fix before sitting your practical driving test.</p><a class="underlink" href="#test-prep">Explore test preparation</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section evening-section" aria-labelledby="evening-title">
+      <div class="shell editorial-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span></span> Daytime and evening practice</p>
+          <h2 id="evening-title">Practise beyond<br>the <em>basics.</em></h2>
+          <p class="section-intro">Talk through the roads you’ll use most. Work on roundabouts, changing lanes or getting comfortable in lower light.</p>
+          <a class="underlink" href="#drive-demos" data-scene-link="roundabout">Watch the roundabout demo</a>
+        </div>
+        <figure class="evening-photo" data-reveal><img src="assets/brisbane-evening.webp" width="1000" height="625" loading="lazy" decoding="async" alt="A leafy Brisbane street at dusk"><figcaption>Ask about evening lesson availability</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="test-section" id="test-prep" aria-labelledby="test-title">
+      <div class="shell test-grid" data-reveal>
+        <div class="test-copy"><p class="eyebrow"><span></span> Driving test preparation</p><h2 id="test-title">Feel ready for<br><em>test day.</em></h2><p>Practise under test conditions or get time behind the wheel right before your practical driving test.</p></div>
+        <article class="test-card"><svg class="icon" aria-hidden="true"><use href="#icon-route"/></svg><h3>Mock driving test</h3><p>A practice run with test-style instructions, followed by feedback on the skills you can work on next.</p><a class="underlink" href="#find" data-book="mock">Enquire about a mock test</a></article>
+        <article class="test-card"><svg class="icon" aria-hidden="true"><use href="#icon-flag"/></svg><h3>Test-day support</h3><p>Ask about a pre-test warm-up and use of an instructor’s vehicle for your practical test.</p><a class="underlink" href="#find" data-book="test-day">Enquire about test day</a></article>
+      </div>
+      <div class="shell editorial-grid test-walkthrough">
+        <figure class="test-photo" data-reveal>
+          <img src="assets/openlane-hero.webp" srcset="assets/openlane-hero-mobile.webp 768w, assets/openlane-hero.webp 1536w" sizes="(max-width: 680px) 90vw, 45vw" width="1536" height="1024" loading="lazy" decoding="async" alt="A learner with an L plate next to a driving school car">
+          <figcaption><a class="underlink" href="#drive-demos" data-scene-link="parallel">Watch the parallel parking demo</a></figcaption>
+        </figure>
+        <div data-reveal>
+          <h3>Plan your test day</h3>
+          <ol class="lesson-steps">
+            <li><span aria-hidden="true">1</span><div><h3>Share your test centre and time</h3><p>Include the location and appointment details when you enquire.</p></div></li>
+            <li><span aria-hidden="true">2</span><div><h3>Arrange a warm-up drive</h3><p>Ask about a lesson before the test so you can get settled in the car.</p></div></li>
+            <li><span aria-hidden="true">3</span><div><h3>Confirm the vehicle and meeting point</h3><p>Check availability before relying on a school car for your test.</p></div></li>
+          </ol>
+          <a class="underlink" href="#find" data-book="test-day">Request test-day support</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-grid" data-reveal>
+        <div><p class="eyebrow"><span></span> Before you book</p><h2 id="faq-title">Good questions.<br><em>Clear answers.</em></h2><p class="section-intro">Common questions from learners and parents before the first drive.</p></div>
+        <div class="faq-list">
+          <details name="driving-questions" open><summary>What should I bring to my first lesson?</summary><p>Bring your learner licence, glasses or contact lenses if your licence requires them, and your logbook or logbook app if you use one. Wear shoes that give you a good feel for the pedals.</p></details>
+          <details name="driving-questions"><summary>Can I choose automatic or manual?</summary><p>Yes. Use the transmission selector to compare lesson options. If you’re unsure, select the type you’re most likely to practise in between lessons.</p></details>
+          <details name="driving-questions"><summary>Can I be picked up from home or school?</summary><p>Include your preferred suburb when you enquire. Discuss the exact meeting point, drop-off and timing when your booking is confirmed.</p></details>
+          <details name="driving-questions"><summary>What if I’ve never driven before?</summary><p>Ask for a first lesson. Your instructor can start with the seat, mirrors and pedals while the car is parked, then move on to starting, stopping and steering somewhere quiet.</p></details>
+          <details name="driving-questions"><summary>Where can I check Queensland logbook requirements?</summary><p>See the <a class="underlink" href="https://www.qld.gov.au/transport/licensing/getting/learner-logbook">Queensland Government learner logbook guide</a> for official requirements, including how to record supervised driving.</p></details>
+          <details name="driving-questions"><summary>Can I use a school car for my driving test?</summary><p>Choose Test-day support and include your test centre and preferred date in the enquiry. Vehicle use depends on the instructor’s availability and your booking confirmation.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section locations-section" id="locations" aria-labelledby="areas-title">
+      <div class="shell area-grid" data-reveal>
+        <div><p class="eyebrow"><span></span> Service areas</p><h2 id="areas-title">Learn close<br>to <em>home.</em></h2><p class="section-intro">Explore pick-up areas across Brisbane, Logan and the Gold Coast. Select a suburb to start a lesson enquiry.</p></div>
+        <div class="area-panel">
+          <fieldset class="region-options"><legend class="sr-only">Choose a service region</legend>
+            <label><input type="radio" name="region" value="brisbane" checked><span>Brisbane</span></label>
+            <label><input type="radio" name="region" value="logan"><span>Logan</span></label>
+            <label><input type="radio" name="region" value="gold-coast"><span>Gold Coast</span></label>
+          </fieldset>
+          <h3 id="region-title">Brisbane pick-up suburbs</h3>
+          <div class="suburb-links" id="suburb-links">
+            <a href="#find" data-suburb="Brisbane City">Brisbane City</a><a href="#find" data-suburb="Chermside">Chermside</a><a href="#find" data-suburb="Nundah">Nundah</a><a href="#find" data-suburb="Aspley">Aspley</a><a href="#find" data-suburb="Stafford">Stafford</a><a href="#find" data-suburb="Carindale">Carindale</a><a href="#find" data-suburb="Coorparoo">Coorparoo</a><a href="#find" data-suburb="Indooroopilly">Indooroopilly</a><a href="#find" data-suburb="Mount Gravatt">Mount Gravatt</a><a href="#find" data-suburb="Sunnybank">Sunnybank</a>
+          </div>
+          <a class="underlink" href="#find">Check another suburb</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="shell closing-inner" data-reveal>
+        <div><h2 id="closing-title">Ready for your first drive?</h2><p>Tell us where you’d like to start and what you want to practise.</p></div>
+        <a class="button" href="#find" data-book="single"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg> Request a lesson</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <div>
+        <a class="wordmark" href="#top" aria-label="Openlane Driving School home">
+          <svg class="brand-mark" aria-hidden="true"><use href="#icon-brand"/></svg>
+          <span>Openlane<span class="wordmark-small">Driving School</span></span>
+        </a>
+        <p>Automatic and manual driving lessons in Brisbane, Logan and the Gold Coast.</p>
+      </div>
+      <div><h2>Lessons</h2><a href="#lessons">Lessons &amp; prices</a><a href="#instructors">Lesson focus</a><a href="#first-lesson">Your first lesson</a><a href="#test-prep">Driving test prep</a></div>
+      <div><h2>Plan a lesson</h2><a href="#locations">Pick-up suburbs</a><a href="#faq">Frequently asked questions</a><a href="#find" data-book="single">Request a lesson</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Openlane Driving School</span><span data-preview>Website preview · Example brand and service areas</span><a href="#top">Back to top</a></div>
+  </footer>
+
+  <div class="mobile-actions" aria-label="Quick lesson links">
+    <a class="button outline-button" href="#lessons">Lesson prices</a>
+    <a class="button" href="#find" data-book="single">Request a lesson</a>
+  </div>
+
+  <a class="back-top icon-button" href="#top" aria-label="Back to top" hidden><span aria-hidden="true">↑</span></a>
+
+  <dialog id="enquiry" aria-labelledby="enquiry-title">
+    <div class="dialog-inner">
+      <button class="icon-button dialog-close" type="button" aria-label="Close enquiry"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      <div id="enquiry-fields">
+        <p class="eyebrow"><span></span> Lesson enquiry</p>
+        <h2 id="enquiry-title" tabindex="-1">Request a lesson</h2>
+        <p class="enquiry-selection" id="enquiry-selection"></p>
+        <p class="form-note" data-preview>Preview mode. Use sample contact details to try the form.</p>
+        <form id="enquiry-form">
+          <div class="enquiry-grid">
+            <label class="field"><span>Pick-up suburb</span><input name="suburb" id="enquiry-suburb" list="suburbs" maxlength="80" required></label>
+            <label class="field"><span>Transmission</span><select name="transmission" id="enquiry-transmission" required><option value="automatic">Automatic</option><option value="manual">Manual</option></select></label>
+            <label class="field"><span>Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
+            <label class="field"><span>Mobile number</span><input name="phone" type="tel" autocomplete="tel" maxlength="30" pattern="[+0-9() .-]{8,30}" required></label>
+            <label class="field full"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="150" required></label>
+            <label class="field full"><span>Preferred day, time or test centre <small>(optional)</small></span><textarea name="notes" rows="2" maxlength="400"></textarea></label>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button class="button" id="submit-enquiry" type="submit">Preview my enquiry</button>
+        </form>
+      </div>
+      <div id="enquiry-result" hidden>
+        <span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span>
+        <h2 id="result-title" tabindex="-1">Your enquiry is ready</h2>
+        <p id="result-message"></p>
+        <div class="result-actions"><button class="button" id="download-enquiry" type="button">Download a copy</button><button class="button outline-button" id="finish-enquiry" type="button">Done</button></div>
+      </div>
+    </div>
+  </dialog>
+  <noscript><div class="no-script">Enable JavaScript to use the lesson finder and enquiry form. You can still browse lesson packages, driving test preparation and FAQs.</div></noscript>
+</body>
+</html>
